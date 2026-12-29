@@ -67,7 +67,7 @@ LibraryManagementSystem/
 You need GCC. The screen is cleared with the `clear` command, so Linux or WSL works best.
 
 ```bash
-git clone https://github.com/mani585-tej/LibraryManagementSystem.git
+git clone https://github.com/KUMARAGURUVEL1/Library-management-system.git
 cd LibraryManagementSystem/LMS
 gcc *.c -o outfile
 ./outfile
